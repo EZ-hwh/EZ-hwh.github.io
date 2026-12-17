@@ -4,6 +4,10 @@ import type { NewsItem } from "@/types";
 
 export const news: NewsItem[] = [
   {
+    date: "2026-12",
+    text: "Attending **NeurIPS 2026** in Sydney, Australia.",
+  },
+  {
     date: "2026-09",
     text: "*Latent Action Reparameterization for Efficient Agent Inference* was accepted to **NeurIPS 2026**.",
   },

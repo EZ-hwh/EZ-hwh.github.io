@@ -58,6 +58,7 @@ export const honors: TimelineEntry[] = [];
 
 // One line each, e.g. "Teaching assistant for …" or "Reviewer for …". [] hides the section.
 export const teachingAndService: string[] = [
+  "Area Chair for Trust4RSI-Agent @ AAAI 2027.",
   "Conference reviewer for ARR, NeurIPS, ICLR, KDD.",
   "TA for \"Algebraic Structures and Mathematical Logic\" (Fudan University, 2022).",
 ];
